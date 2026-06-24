@@ -11,7 +11,7 @@ import base64
 from datetime import datetime
 
 # ============ 导入样式和功能模块 ============
-from functions import style
+import style
 from functions import (
     添加动物记录, 删除动物记录, 显示动物卡片带互动,
     添加闲置物品, 删除闲置物品, 显示闲置卡片带互动,
